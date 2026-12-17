@@ -1,0 +1,17 @@
+{
+  "name": "kaamly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KAAMLY service marketplace",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
